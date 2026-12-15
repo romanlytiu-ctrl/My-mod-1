@@ -2,10 +2,11 @@
   {
     "name": "Чит-Центр",
     "cost": 1,
+    "gold": 10,
+    "science": 10,
     "uniques": [
-      "Provides [500] [Gold]",
-      "[5] population in this city",
-      "Promotes all units [2] time(s)"
+      "Gain [500] [Gold]",
+      "[5] population [in this city]"
     ]
   }
 ]
